@@ -1,0 +1,463 @@
+{
+  "last_run": {
+    "timestamp": "2026-11-24T07:22:19.142006+00:00",
+    "prompt": "push my code to github",
+    "model": "qwen/qwen3.8-27b",
+    "execution_time": 11.41,
+    "prompt_tokens": 6416,
+    "completion_tokens": 295,
+    "total_tokens": 6711
+  },
+  "history": [
+    {
+      "timestamp": "2026-11-21T14:00:15.885456+00:00",
+      "prompt": "git init, git branch -M main, git remote add origin https://github.com/amittsv001-cmd/devops-agent-.git, aur git fetch origin commands chala kar output dikhao",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 10.41,
+      "prompt_tokens": 2108,
+      "completion_tokens": 821,
+      "total_tokens": 2929
+    },
+    {
+      "timestamp": "2026-11-21T14:05:06.257779+00:00",
+      "prompt": "amittsv001-cmd/devops-agent- repo ke liye branch test/agent-github-check par changes commit karke push aur PR banao jiska title \"Test agent GitHub integration\" ho",
+      "model": "openai/gpt-oss-20b",
+      "execution_time": 58.42,
+      "prompt_tokens": 24208,
+      "completion_tokens": 7059,
+      "total_tokens": 31267
+    },
+    {
+      "timestamp": "2026-11-21T14:45:39.763492+00:00",
+      "prompt": "branch test/agent-github-check banao aur agent_check.txt commit karke origin par push karo",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 4.97,
+      "prompt_tokens": 4781,
+      "completion_tokens": 213,
+      "total_tokens": 4994
+    },
+    {
+      "timestamp": "2026-11-21T14:49:09.646534+00:00",
+      "prompt": "branch test/agent-github-check banao aur agent_check.txt commit karke origin par push karo",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 3.93,
+      "prompt_tokens": 4831,
+      "completion_tokens": 213,
+      "total_tokens": 5044
+    },
+    {
+      "timestamp": "2026-11-21T14:50:22.024222+00:00",
+      "prompt": "git checkout -b test/agent-github-check command chala kar output dikhao",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 1.31,
+      "prompt_tokens": 1413,
+      "completion_tokens": 86,
+      "total_tokens": 1499
+    },
+    {
+      "timestamp": "2026-11-21T14:50:52.662253+00:00",
+      "prompt": "git add agent_check.txt && git commit -m \"Test agent github check\" command chala kar output dikhao",
+      "model": "openai/gpt-oss-20b",
+      "execution_time": 12.87,
+      "prompt_tokens": 2896,
+      "completion_tokens": 336,
+      "total_tokens": 3232
+    },
+    {
+      "timestamp": "2026-11-21T14:52:09.149823+00:00",
+      "prompt": "git add agent_check.txt command chala kar output dikhao",
+      "model": "openai/gpt-oss-20b",
+      "execution_time": 15.67,
+      "prompt_tokens": 1976,
+      "completion_tokens": 344,
+      "total_tokens": 2320
+    },
+    {
+      "timestamp": "2026-11-21T14:53:42.289757+00:00",
+      "prompt": "git commit -m \"Test agent github check\" command chala kar output dikhao",
+      "model": "openai/gpt-oss-20b",
+      "execution_time": 19.73,
+      "prompt_tokens": 1665,
+      "completion_tokens": 623,
+      "total_tokens": 2288
+    },
+    {
+      "timestamp": "2026-11-21T14:58:25.140338+00:00",
+      "prompt": "git commit -m \"Test agent github check\" command chala kar output dikhao",
+      "model": "openai/gpt-oss-20b",
+      "execution_time": 16.65,
+      "prompt_tokens": 2001,
+      "completion_tokens": 445,
+      "total_tokens": 2446
+    },
+    {
+      "timestamp": "2026-11-21T14:59:46.363553+00:00",
+      "prompt": "agent_check.txt mein \"github test ok\" likh kar git add agent_check.txt command chala kar output dikhao",
+      "model": "openai/gpt-oss-20b",
+      "execution_time": 18.37,
+      "prompt_tokens": 1700,
+      "completion_tokens": 525,
+      "total_tokens": 2225
+    },
+    {
+      "timestamp": "2026-11-21T15:01:01.450495+00:00",
+      "prompt": "git commit -m \"Test agent github check\" command chala kar output dikhao",
+      "model": "openai/gpt-oss-20b",
+      "execution_time": 18.8,
+      "prompt_tokens": 1665,
+      "completion_tokens": 581,
+      "total_tokens": 2246
+    },
+    {
+      "timestamp": "2026-11-21T15:02:46.396491+00:00",
+      "prompt": "git add agent_check.txt command chala kar output dikhao",
+      "model": "openai/gpt-oss-20b",
+      "execution_time": 15.89,
+      "prompt_tokens": 1976,
+      "completion_tokens": 344,
+      "total_tokens": 2320
+    },
+    {
+      "timestamp": "2026-11-21T15:04:15.709449+00:00",
+      "prompt": "git commit -m \"Test agent github check\" command chala kar output dikhao",
+      "model": "openai/gpt-oss-20b",
+      "execution_time": 19.68,
+      "prompt_tokens": 1665,
+      "completion_tokens": 665,
+      "total_tokens": 2330
+    },
+    {
+      "timestamp": "2026-11-21T15:05:37.452909+00:00",
+      "prompt": "git push -u origin test/agent-github-check command chala kar output dikhao",
+      "model": "openai/gpt-oss-20b",
+      "execution_time": 26.58,
+      "prompt_tokens": 1670,
+      "completion_tokens": 535,
+      "total_tokens": 2205
+    },
+    {
+      "timestamp": "2026-11-21T15:08:06.055167+00:00",
+      "prompt": "amittsv001-cmd/devops-agent- repo mein test/agent-github-check branch ke liye commit message \"Test agent github check\" aur title \"Test agent GitHub integration\" ke saath PR banao",
+      "model": "openai/gpt-oss-20b",
+      "execution_time": 38.44,
+      "prompt_tokens": 2141,
+      "completion_tokens": 1314,
+      "total_tokens": 3455
+    },
+    {
+      "timestamp": "2026-11-21T15:13:44.240675+00:00",
+      "prompt": "git push -u origin test/agent-github-check command chala kar output dikhao",
+      "model": "openai/gpt-oss-20b",
+      "execution_time": 69.75,
+      "prompt_tokens": 1670,
+      "completion_tokens": 535,
+      "total_tokens": 2205
+    },
+    {
+      "timestamp": "2026-11-21T15:17:10.772664+00:00",
+      "prompt": "amittsv001-cmd/devops-agent- repo mein test/agent-github-check branch ke liye commit message \"Test agent github check\" aur title \"Test agent GitHub integration\" ke saath PR banao",
+      "model": "openai/gpt-oss-20b",
+      "execution_time": 35.65,
+      "prompt_tokens": 2141,
+      "completion_tokens": 1285,
+      "total_tokens": 3426
+    },
+    {
+      "timestamp": "2026-11-22T05:17:01.722736+00:00",
+      "prompt": "read file demo.txt and add line \"will watch for changes\"",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 3.13,
+      "prompt_tokens": 2484,
+      "completion_tokens": 338,
+      "total_tokens": 2822
+    },
+    {
+      "timestamp": "2026-11-22T05:22:58.969426+00:00",
+      "prompt": "Push a file to the `main` branch of the GitHub repository `amittsv001-cmd/devops-agent-`: - File name: `agent_test.txt` - File content: `Agent GitHub connection test successful.` - Commit message: `Add agent_test.txt via DevOps agent` After pushing, show me the commit SHA and the GitHub link to the file.",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 2.65,
+      "prompt_tokens": 4341,
+      "completion_tokens": 247,
+      "total_tokens": 4588
+    },
+    {
+      "timestamp": "2026-11-22T05:26:16.271995+00:00",
+      "prompt": "read demo.txt file and count all words and print their number of occurances",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 3.16,
+      "prompt_tokens": 3679,
+      "completion_tokens": 596,
+      "total_tokens": 4275
+    },
+    {
+      "timestamp": "2026-11-22T05:42:32.888982+00:00",
+      "prompt": "hii read master_agent.py file and tell me about this",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 3.04,
+      "prompt_tokens": 7051,
+      "completion_tokens": 173,
+      "total_tokens": 7224
+    },
+    {
+      "timestamp": "2026-11-22T05:55:02.500339+00:00",
+      "prompt": "read file demo.txt and add line \" changes in these directories: ['C:\\\\Users\\\\welcome\\\\Desktop\\\\gemini 2 agent'\"",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 2.91,
+      "prompt_tokens": 3702,
+      "completion_tokens": 252,
+      "total_tokens": 3954
+    },
+    {
+      "timestamp": "2026-11-22T05:55:41.895915+00:00",
+      "prompt": "now read my file demo.txt and count all words and tell numbers",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 1.2,
+      "prompt_tokens": 2300,
+      "completion_tokens": 272,
+      "total_tokens": 2572
+    },
+    {
+      "timestamp": "2026-11-22T06:13:24.707808+00:00",
+      "prompt": "read demo.txt file and tell me about this",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 2.28,
+      "prompt_tokens": 2510,
+      "completion_tokens": 330,
+      "total_tokens": 2840
+    },
+    {
+      "timestamp": "2026-11-22T06:13:52.475247+00:00",
+      "prompt": "okay read demo.txt and count all words number and tell",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 1.25,
+      "prompt_tokens": 2555,
+      "completion_tokens": 213,
+      "total_tokens": 2768
+    },
+    {
+      "timestamp": "2026-11-22T06:26:59.256514+00:00",
+      "prompt": "read demo.txt file and tell me about this file",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 1.86,
+      "prompt_tokens": 2566,
+      "completion_tokens": 298,
+      "total_tokens": 2864
+    },
+    {
+      "timestamp": "2026-11-24T05:27:57.968666+00:00",
+      "prompt": "read demo.text file and tell about this",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 4.06,
+      "prompt_tokens": 4770,
+      "completion_tokens": 351,
+      "total_tokens": 5121
+    },
+    {
+      "timestamp": "2026-11-24T05:28:24.798192+00:00",
+      "prompt": "count word of demo.txt file and tell",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 2.83,
+      "prompt_tokens": 2638,
+      "completion_tokens": 106,
+      "total_tokens": 2744
+    },
+    {
+      "timestamp": "2026-11-24T05:28:49.618046+00:00",
+      "prompt": "count alphabet also",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 6.35,
+      "prompt_tokens": 5134,
+      "completion_tokens": 510,
+      "total_tokens": 5644
+    },
+    {
+      "timestamp": "2026-11-24T05:37:42.906560+00:00",
+      "prompt": "read demo.txt and tell about this file",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 1.87,
+      "prompt_tokens": 2720,
+      "completion_tokens": 313,
+      "total_tokens": 3033
+    },
+    {
+      "timestamp": "2026-11-24T05:38:14.068953+00:00",
+      "prompt": "count alphabet of demo.txt file",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 1.81,
+      "prompt_tokens": 2733,
+      "completion_tokens": 390,
+      "total_tokens": 3123
+    },
+    {
+      "timestamp": "2026-11-24T05:39:39.327643+00:00",
+      "prompt": "tell  alphabet number of demo.txt file",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 7.03,
+      "prompt_tokens": 2800,
+      "completion_tokens": 397,
+      "total_tokens": 3197
+    },
+    {
+      "timestamp": "2026-11-24T06:14:09.312169+00:00",
+      "prompt": "read demo.txt and tell about this",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 1.87,
+      "prompt_tokens": 1189,
+      "completion_tokens": 242,
+      "total_tokens": 1431
+    },
+    {
+      "timestamp": "2026-11-24T06:17:03.234909+00:00",
+      "prompt": "line add krni hai ye kya kiya",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 0.65,
+      "prompt_tokens": 1090,
+      "completion_tokens": 163,
+      "total_tokens": 1253
+    },
+    {
+      "timestamp": "2026-11-24T06:29:23.488204+00:00",
+      "prompt": "read demo.txt file and add this line \"this is for testing\"",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 2.56,
+      "prompt_tokens": 2857,
+      "completion_tokens": 244,
+      "total_tokens": 3101
+    },
+    {
+      "timestamp": "2026-11-24T06:33:38.687026+00:00",
+      "prompt": "now tell me about demo file",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 2.91,
+      "prompt_tokens": 5417,
+      "completion_tokens": 324,
+      "total_tokens": 5741
+    },
+    {
+      "timestamp": "2026-11-24T06:34:14.772753+00:00",
+      "prompt": "now read and tell me about demo.txt",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 1.29,
+      "prompt_tokens": 2845,
+      "completion_tokens": 205,
+      "total_tokens": 3050
+    },
+    {
+      "timestamp": "2026-11-24T06:34:35.202548+00:00",
+      "prompt": "now count words of demo.txt file",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 0.89,
+      "prompt_tokens": 3023,
+      "completion_tokens": 44,
+      "total_tokens": 3067
+    },
+    {
+      "timestamp": "2026-11-24T06:35:05.654393+00:00",
+      "prompt": "tell total count of words of demo.txt",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 0.95,
+      "prompt_tokens": 3025,
+      "completion_tokens": 46,
+      "total_tokens": 3071
+    },
+    {
+      "timestamp": "2026-11-24T06:41:27.831886+00:00",
+      "prompt": "add line in demo.txt \"testing is ready\"",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 2.71,
+      "prompt_tokens": 4415,
+      "completion_tokens": 247,
+      "total_tokens": 4662
+    },
+    {
+      "timestamp": "2026-11-24T06:41:54.853082+00:00",
+      "prompt": "read demo.txt file and tell me about this",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 1.93,
+      "prompt_tokens": 2859,
+      "completion_tokens": 423,
+      "total_tokens": 3282
+    },
+    {
+      "timestamp": "2026-11-24T06:42:19.295569+00:00",
+      "prompt": "now count words of this file",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 1.2,
+      "prompt_tokens": 2699,
+      "completion_tokens": 41,
+      "total_tokens": 2740
+    },
+    {
+      "timestamp": "2026-11-24T06:49:49.099886+00:00",
+      "prompt": "okay push my code to github",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 11.87,
+      "prompt_tokens": 3947,
+      "completion_tokens": 334,
+      "total_tokens": 4281
+    },
+    {
+      "timestamp": "2026-11-24T06:50:33.390199+00:00",
+      "prompt": "yes proceed with option 3",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 1.19,
+      "prompt_tokens": 2902,
+      "completion_tokens": 178,
+      "total_tokens": 3080
+    },
+    {
+      "timestamp": "2026-11-24T06:56:08.079783+00:00",
+      "prompt": "4.",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 1.25,
+      "prompt_tokens": 2894,
+      "completion_tokens": 128,
+      "total_tokens": 3022
+    },
+    {
+      "timestamp": "2026-11-24T06:56:42.230660+00:00",
+      "prompt": "push code to github ( create a PR)",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 8.89,
+      "prompt_tokens": 3957,
+      "completion_tokens": 288,
+      "total_tokens": 4245
+    },
+    {
+      "timestamp": "2026-11-24T06:59:26.490093+00:00",
+      "prompt": "push my code to github",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 8.03,
+      "prompt_tokens": 3880,
+      "completion_tokens": 338,
+      "total_tokens": 4218
+    },
+    {
+      "timestamp": "2026-11-24T07:13:40.593248+00:00",
+      "prompt": "push my code to github",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 16.66,
+      "prompt_tokens": 3873,
+      "completion_tokens": 316,
+      "total_tokens": 4189
+    },
+    {
+      "timestamp": "2026-11-24T07:18:21.688444+00:00",
+      "prompt": "push my code and file to github",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 4.89,
+      "prompt_tokens": 3754,
+      "completion_tokens": 172,
+      "total_tokens": 3926
+    },
+    {
+      "timestamp": "2026-11-24T07:22:19.142006+00:00",
+      "prompt": "push my code to github",
+      "model": "qwen/qwen3.8-27b",
+      "execution_time": 11.41,
+      "prompt_tokens": 6416,
+      "completion_tokens": 295,
+      "total_tokens": 6711
+    }
+  ]
+}
